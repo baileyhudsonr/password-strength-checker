@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Password Strength Checker</title>
+<style>
+body{font-family:Arial;background:#fef2f2;padding:25px}
+main{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px}
+input{width:100%;padding:12px;box-sizing:border-box;margin:10px 0}
+#meter{height:12px;background:#e5e7eb;border-radius:10px;overflow:hidden}
+#bar{height:100%;width:0%;transition:width .2s}
+li{padding:7px}
+</style>
+</head>
+<body>
+<main>
+<h1>Password Strength Checker</h1>
+<input id="password" type="password" placeholder="Enter a password">
+<div id="meter"><div id="bar"></div></div>
+<h3 id="strength">Strength: Not checked</h3>
+<ul id="checks"></ul>
+</main>
+<script>
+const password=document.getElementById("password");
+const bar=document.getElementById("bar");
+const strength=document.getElementById("strength");
+const checks=document.getElementById("checks");
+
+function analyze(){
+const p=password.value;
+const rules=[
+["At least 8 characters",p.length>=8],
+["Contains uppercase letter",/[A-Z]/.test(p)],
+["Contains lowercase letter",/[a-z]/.test(p)],
+["Contains a number",/[0-9]/.test(p)],
+["Contains a special character",/[^A-Za-z0-9]/.test(p)]
+];
+const score=rules.filter(r=>r[1]).length;
+const labels=["Very Weak","Weak","Fair","Good","Strong"];
+strength.textContent="Strength: "+(p?labels[score-1]||"Very Weak":"Not checked");
+bar.style.width=(score*20)+"%";
+bar.style.background=score<2?"#ef4444":score<4?"#eab308":"#16a34a";
+checks.innerHTML="";
+rules.forEach(([label,passed])=>{
+const li=document.createElement("li");
+li.textContent=(passed?"✓ ":"○ ")+label;
+checks.append(li);
+});
+}
+password.addEventListener("input",analyze);
+analyze();
+</script>
+</main>
+</body>
+</html>
