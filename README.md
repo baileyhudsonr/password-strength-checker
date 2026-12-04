@@ -12,3 +12,5 @@ A simple tool for checking password strength.
 To help users understand password strength.
 ## Usage
 Enter a password to receive feedback about its strength and complexity.
+## Example
+Compare short and long sample passwords to understand password strength.
