@@ -14,3 +14,5 @@ To help users understand password strength.
 Enter a password to receive feedback about its strength and complexity.
 ## Example
 Compare short and long sample passwords to understand password strength.
+## Project Goals
+Improve awareness of password security and strength.
