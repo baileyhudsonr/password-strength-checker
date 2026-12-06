@@ -16,3 +16,6 @@ Enter a password to receive feedback about its strength and complexity.
 Compare short and long sample passwords to understand password strength.
 ## Project Goals
 Improve awareness of password security and strength.
+## Key Benefits
+- Password strength awareness
+- Useful security feedback
