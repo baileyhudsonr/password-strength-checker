@@ -19,3 +19,5 @@ Improve awareness of password security and strength.
 ## Key Benefits
 - Password strength awareness
 - Useful security feedback
+## Future Improvements
+- Improve password strength feedback.
