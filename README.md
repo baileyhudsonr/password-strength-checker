@@ -21,3 +21,5 @@ Improve awareness of password security and strength.
 - Useful security feedback
 ## Future Improvements
 - Improve password strength feedback.
+## Usage Tips
+Use sample passwords instead of real account credentials.
