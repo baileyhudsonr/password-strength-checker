@@ -23,3 +23,5 @@ Improve awareness of password security and strength.
 - Improve password strength feedback.
 ## Usage Tips
 Use sample passwords instead of real account credentials.
+## Testing Checklist
+- [ ] Compare strength feedback using sample passwords.
